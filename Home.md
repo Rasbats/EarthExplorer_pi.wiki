@@ -4,9 +4,9 @@ New legacy plugin to drive Google Earth (GE).
 
 ![5 panama](https://user-images.githubusercontent.com/2537240/102997817-d5e73680-451d-11eb-8b49-14fab9e753a3.jpg)
 
-Allows control of the GE camera. The autopilot can be used. A sample GPX is included. This is a route through the new locks at the southern end of the Panama Canal.
+Allows control of the GE camera. The autopilot can be used. A sample GPX is included. This is a route through the new locks at the southern end of the Panama Canal. The default model to drive is a panamax container ship.
 
-**Install**
+**Plugin Install**
 
 Install the plugin in the normal way for a legacy plugin.
 
@@ -25,8 +25,38 @@ If not already installed download and install Google Earth Pro. Not sure if the 
 
 ## Setting up
 
-**Start the Chrome Web Server**. 
+**Start the Chrome Web Server** 
+
 It displays with a button to choose the default folder. Select the GetpPrivateApplicationDataLocation() folder mentioned above.
+
+**Start OpenCPN**
+
+Start your OpenCPN and enable EarthExplorer. Start the plugin to test the drive function is working. Very similar to ShipDriver (!!!).
+Testing will have created a 'placemark.kml' file in the GetpPrivateApplicationDataLocation() folder along with the model file 'container.dae'. Another file is also copied there ... 'link.kml'. This provides the network link with GE.
+
+**Start Google Earth**
+
+**File->Open** and select 'placemark.kml' from the same folder as you set up in the Chrome webserver. 
+* GE should fly to the location of your vessel. You should see the model in the centre of the GE display.
+* A place called 'model' will have been added to GE 'Temporary Places'.
+
+**File->Open** and select 'link.kml'. This will add a place 'Earth Explorer' to 'Temporary Places'. One of the contents of this place is 'model'.
+
+Start driving the vessel in OpenCPN. You should see the model moving across the screen. If you can still see the model that was dropped when you opened 'placemark.kml' you can de-select and delete that place, as it is no longer needed.
+
+Select the '3D Buildings' layer in GE if you want to see models. These show the bridges at the southern end of the Panama Canal.
+
+**Closing Google Earth**
+
+**Important**. Do not save the temporary places when you close GE. You need to repeat the startup procedure listed above when you open GE again.
+
+## Enjoy your toy
+
+If you have other GPX files for interesting pilotages or other ship models please PM me. 
+
+
+
+
 
 
 
