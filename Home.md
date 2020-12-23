@@ -49,7 +49,7 @@ Select the '3D Buildings' layer in GE if you want to see models. These show the 
 
 Press 'Camera' if you want to zoom in or pan/tilt the display in GE.
 
-**Closing Google Earth**
+### Closing Google Earth
 
 **Important**. Do not save the temporary places when you close GE. You need to repeat the startup procedure listed above when you open GE again.
 
