@@ -12,7 +12,7 @@ Install the plugin in the normal way for a legacy plugin.
 
 **Extra requirements**
 
-At the moment the Google Chrome Web Server extension is used to serve the KML files used by GE. 
+At the moment the Google Chrome Web Server extension is used to serve the KML files used by GE. Chrome is cross-platform and can be used on MacOSX, Linux and Windows.
 
 * Install Google Chrome (if not already installed)
 * Start Chrome
@@ -21,5 +21,12 @@ At the moment the Google Chrome Web Server extension is used to serve the KML fi
 
 On first starting to drive with EarthExplorer the files to link with GE are copied to the GetpPrivateApplicationDataLocation() directory. On Windows this will be similar to  **C:\ProgramData\opencpn\plugins\EarthExplorer_pi\data** . On Linux it will be like  **home/.opencpn/plugins/EarthExplorer_pi/data**.
 
-## Using the plugin
+If not already installed download and install Google Earth Pro. Not sure if the version available from Paul Higgins is compatible.
+
+## Setting up
+
+**Start the Chrome Web Server**. 
+It displays with a button to choose the default folder. Select the GetpPrivateApplicationDataLocation() folder mentioned above.
+
+
 
