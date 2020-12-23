@@ -4,7 +4,8 @@ New legacy plugin to drive Google Earth (GE).
 
 ![5 panama](https://user-images.githubusercontent.com/2537240/102997817-d5e73680-451d-11eb-8b49-14fab9e753a3.jpg)
 
-Allows control of the GE camera. The autopilot can be used. A sample GPX is included. This is a route through the new locks at the southern end of the Panama Canal. The default model to drive is a panamax container ship.
+In addition to driving a simulated vessel across the chart of OpenCPN the vessel can be displayed on Google Earth.
+The plugin controls the GE camera position. The autopilot can be used. A sample GPX is included. This is a route through the new locks at the southern end of the Panama Canal. The default model to drive is a panamax container ship.
 
 **Plugin Install**
 
@@ -46,11 +47,15 @@ Start driving the vessel in OpenCPN. You should see the model moving across the 
 
 Select the '3D Buildings' layer in GE if you want to see models. These show the bridges at the southern end of the Panama Canal.
 
+Press 'Camera' if you want to zoom in or pan/tilt the display in GE.
+
 **Closing Google Earth**
 
 **Important**. Do not save the temporary places when you close GE. You need to repeat the startup procedure listed above when you open GE again.
 
 ## Enjoy your toy
+
+Many bugs remain. Pleae PM me if you see anything that needs fixing.
 
 If you have other GPX files for interesting pilotages or other ship models please PM me. 
 
