@@ -61,7 +61,7 @@ Many bugs remain. Pleae PM me if you see anything that needs fixing.
 
 If you have other GPX files for interesting pilotages or other ship models please PM me. 
 
-
+[Announcement on the Cruisers Forum](https://www.cruisersforum.com/forums/showthread.php?p=3304453#post3304453)
 
 
 
