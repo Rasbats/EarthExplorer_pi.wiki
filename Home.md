@@ -6,6 +6,10 @@ New legacy plugin to drive Google Earth (GE).
 
 Allows control of the GE camera. The autopilot can be used. A sample GPX is included. This is a route through the new locks at the southern end of the Panama Canal.
 
+**Install**
+
+Install the plugin in the normal way for a legacy plugin.
+
 **Extra requirements**
 
 At the moment the Google Chrome Web Server extension is used to serve the KML files used by GE. 
@@ -15,8 +19,7 @@ At the moment the Google Chrome Web Server extension is used to serve the KML fi
 * Add the webserver extension
 * Start the webserver. After this the Chrome Browser can be shut down. It does not have to be the default browser
 
-On first starting to drive with EarthExplorer the files to link with GE are copied to the GetpPrivateApplicationDataLocation() directory. On Windows this will be similar to the  **C:\ProgramData\opencpn\plugins\EarthExplorer_pi\data**  folder. On Linux it will be like  **home/.opencpn/plugins/EarthExplorer_pi/data**.
-
+On first starting to drive with EarthExplorer the files to link with GE are copied to the GetpPrivateApplicationDataLocation() directory. On Windows this will be similar to  **C:\ProgramData\opencpn\plugins\EarthExplorer_pi\data** . On Linux it will be like  **home/.opencpn/plugins/EarthExplorer_pi/data**.
 
 
 
