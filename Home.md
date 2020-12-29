@@ -23,6 +23,7 @@ At the moment the Google Chrome Web Server extension is used to serve the KML fi
 On first starting to drive with EarthExplorer the files to link with GE are copied to the GetpPrivateApplicationDataLocation() directory. On Windows this will be similar to  **C:\ProgramData\opencpn\plugins\EarthExplorer_pi\data** . On Linux it will be like  **home/.opencpn/plugins/EarthExplorer_pi/data**.
 
 If not already installed download and install Google Earth Pro: [https://www.google.com/earth/download/gep/agree.html](https://www.google.com/earth/download/gep/agree.html)
+
 Not sure if the version available from Paul Higgins is compatible.
 
 ## Setting up
